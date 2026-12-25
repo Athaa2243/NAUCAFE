@@ -1,0 +1,318 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Costra Bakery &amp; Cafe — Panel Admin &amp; Kontak</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8d3253a976dbead6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-indigo': '#2E2A5E',
+        'brand-coffee': '#815439',
+        'brand-cream': '#FFF8F4',
+        'light-primary': '#2E2A5E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E3DFFF',
+        'light-on-primary-container': '#181348',
+        'light-secondary': '#815439',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBC9',
+        'light-on-secondary-container': '#4B2710',
+        'light-tertiary': '#7A5828',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDD',
+        'light-on-tertiary-container': '#462B00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F4',
+        'light-on-background': '#221A12',
+        'light-surface': '#FFF8F4',
+        'light-surface-dim': '#E7D7C9',
+        'light-surface-bright': '#FFF8F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1E5',
+        'light-surface-container': '#FBEBDD',
+        'light-surface-container-high': '#F5E6D7',
+        'light-surface-container-highest': '#EFE0D2',
+        'light-on-surface': '#221A12',
+        'light-surface-variant': '#E5E1EC',
+        'light-on-surface-variant': '#5F5D67',
+        'light-outline': '#8A7E72',
+        'light-outline-variant': '#D2C4B6',
+        'light-inverse-surface': '#382F25',
+        'light-inverse-on-surface': '#FEEEE0',
+        'light-inverse-primary': '#C5C0FE',
+        'dark-primary': '#C5C0FE',
+        'dark-on-primary': '#2E2A5D',
+        'dark-primary-container': '#444076',
+        'dark-on-primary-container': '#E3DFFF',
+        'dark-secondary': '#F5BA99',
+        'dark-on-secondary': '#4B2710',
+        'dark-secondary-container': '#663D24',
+        'dark-on-secondary-container': '#FFDBC9',
+        'dark-tertiary': '#ECBF86',
+        'dark-on-tertiary': '#462B00',
+        'dark-tertiary-container': '#5F4113',
+        'dark-on-tertiary-container': '#FFEEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#19120A',
+        'dark-on-background': '#EFE0D2',
+        'dark-surface': '#19120A',
+        'dark-surface-dim': '#19120A',
+        'dark-surface-bright': '#41382E',
+        'dark-surface-container-lowest': '#130D06',
+        'dark-surface-container-low': '#221A12',
+        'dark-surface-container': '#261E15',
+        'dark-surface-container-high': '#31291F',
+        'dark-surface-container-highest': '#3C332A',
+        'dark-on-surface': '#EFE0D2',
+        'dark-surface-variant': '#47464F',
+        'dark-on-surface-variant': '#C8C5D0',
+        'dark-outline': '#928F9A',
+        'dark-outline-variant': '#47464F',
+        'dark-inverse-surface': '#EFE0D2',
+        'dark-inverse-on-surface': '#382F25',
+        'dark-inverse-primary': '#5C588F',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Nunito"', 'sans-serif'],
+        'body': ['"Nunito"', 'sans-serif'],
+        'label': ['"Nunito"', 'sans-serif'],
+        'tagline': ['"Dancing Script"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'tagline-script': ['28px', { lineHeight: '34px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen w-full mx-auto bg-light-surface flex flex-col pb-gutter-xl" style="max-width: 430px;">
+
+    <!-- Contextual Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="../home-menu/HomeMenu.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Kembali ke beranda" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-sm transition-transform duration-state-change ease-state-change active:scale-95">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </a>
+
+      <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Panel Admin &amp; Kontak</h1>
+
+      <div class="w-11 h-11 rounded-full bg-light-surface-container-low text-light-secondary flex items-center justify-center shrink-0" aria-hidden="true">
+        <span class="material-symbols-outlined text-title-lg">storefront</span>
+      </div>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-gutter-lg">
+
+      <!-- 1. Kartu Toggle Status Toko (Buka / Tutup) -->
+      <section aria-label="Status toko">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="rounded-xl bg-light-surface-container-lowest p-gutter-md shadow-md flex items-center justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <div class="flex items-center gap-gutter-sm">
+              <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Status Toko</h2>
+              <span id="store-status-pill" class="rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-0.5 font-label text-label-sm" data-design-text-token="label-sm">Buka</span>
+            </div>
+            <p id="store-status-desc" class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Menerima pesanan pickup, delivery, dan meja
+            </p>
+          </div>
+
+          <button id="store-toggle" type="button" role="switch" aria-checked="true" aria-label="Ubah status toko buka atau tutup" class="relative inline-flex items-center w-14 h-8 rounded-full bg-light-primary p-1 transition-colors duration-state-change ease-state-change shrink-0 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-light-primary">
+            <span id="store-toggle-knob" class="w-6 h-6 rounded-full bg-light-on-primary shadow-sm transform translate-x-6 transition-transform duration-state-change ease-state-change"></span>
+          </button>
+        </article>
+      </section>
+
+      <!-- 2. Kartu Info Kontak -->
+      <section aria-label="Informasi kontak gerai">
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-light-surface-container-lowest p-gutter-md shadow-md flex flex-col gap-gutter-md">
+          <header class="flex items-center justify-between">
+            <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Info Kontak Gerai</h2>
+            <span class="font-tagline text-title-lg text-light-secondary" data-design-text-token="tagline-script">costra</span>
+          </header>
+
+          <div class="flex flex-col gap-gutter-sm">
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary shrink-0 mt-0.5" aria-hidden="true">location_on</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Alamat Gerai</span>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Jl. Kemang Raya No. 48, Jakarta Selatan</p>
+              </div>
+            </div>
+
+            <div class="flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-title-lg text-light-secondary shrink-0 mt-0.5" aria-hidden="true">schedule</span>
+              <div class="flex flex-col">
+                <span class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Jam Operasional</span>
+                <p class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Setiap Hari • 07:00 – 21:00 WIB</p>
+              </div>
+            </div>
+          </div>
+
+          <footer>
+            <a href="https://wa.me/6281234567890" target="_blank" rel="noopener noreferrer" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-secondary text-light-on-secondary px-gutter-lg py-3 font-label text-label-lg shadow-sm transition-transform duration-state-change ease-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">chat</span>
+              <span data-design-text-token="label-lg">Hubungi via WhatsApp</span>
+            </a>
+          </footer>
+        </article>
+      </section>
+
+      <!-- 3. Form Tambah Menu Baru -->
+      <section aria-label="Form tambah menu baru">
+        <article class="rounded-xl bg-light-surface-container-lowest p-gutter-md shadow-md flex flex-col gap-gutter-md">
+          <header class="flex flex-col gap-gutter-xs">
+            <h2 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Tambah Menu Baru</h2>
+            <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">
+              Tambahkan sajian kopi atau roti terbaru ke katalog Costra.
+            </p>
+          </header>
+
+          <form id="add-menu-form" class="flex flex-col gap-gutter-md">
+            <!-- Judul Menu -->
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="menu-title" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Judul Menu</label>
+              <input id="menu-title" type="text" required placeholder="Contoh: Iced Klepon Latte" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            </div>
+
+            <!-- Kategori & Harga -->
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="menu-category" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Kategori</label>
+                <select id="menu-category" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-sm py-2.5 font-body text-body-md text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                  <option value="coffee">Coffee</option>
+                  <option value="pastry">Pastry</option>
+                  <option value="matcha">Matcha</option>
+                  <option value="non-coffee">Non-Coffee</option>
+                </select>
+              </div>
+
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="menu-price" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Harga (Rp)</label>
+                <input id="menu-price" type="number" min="1000" step="500" required placeholder="38000" class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-2.5 font-body text-body-md text-light-on-surface tabular-nums placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+              </div>
+            </div>
+
+            <!-- Deskripsi -->
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="menu-desc" class="font-label text-label-md text-light-on-surface" data-design-text-token="label-md">Deskripsi</label>
+              <textarea id="menu-desc" rows="3" required placeholder="Espresso house blend dengan gula aren dan aroma pandan lembut." class="w-full rounded-md border border-light-outline-variant bg-light-surface px-gutter-md py-2.5 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary"></textarea>
+            </div>
+
+            <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-3.5 font-label text-label-lg shadow-md transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add_circle</span>
+              <span id="submit-menu-label" data-design-text-token="label-lg">Simpan Menu Baru</span>
+            </button>
+          </form>
+        </article>
+      </section>
+
+    </main>
+  </div>
+
+  <script>
+    const toggleBtn = document.getElementById('store-toggle');
+    const toggleKnob = document.getElementById('store-toggle-knob');
+    const statusPill = document.getElementById('store-status-pill');
+    const statusDesc = document.getElementById('store-status-desc');
+
+    toggleBtn.addEventListener('click', () => {
+      const isOpen = toggleBtn.getAttribute('aria-checked') === 'true';
+      const nextOpen = !isOpen;
+      toggleBtn.setAttribute('aria-checked', String(nextOpen));
+
+      if (nextOpen) {
+        toggleBtn.classList.remove('bg-light-surface-container-highest');
+        toggleBtn.classList.add('bg-light-primary');
+        toggleKnob.classList.add('translate-x-6');
+        statusPill.textContent = 'Buka';
+        statusPill.className = 'rounded-full bg-light-secondary-container text-light-on-secondary-container px-gutter-sm py-0.5 font-label text-label-sm';
+        statusDesc.textContent = 'Menerima pesanan pickup, delivery, dan meja';
+      } else {
+        toggleBtn.classList.remove('bg-light-primary');
+        toggleBtn.classList.add('bg-light-surface-container-highest');
+        toggleKnob.classList.remove('translate-x-6');
+        statusPill.textContent = 'Tutup';
+        statusPill.className = 'rounded-full bg-light-surface-container-high text-light-on-surface-variant px-gutter-sm py-0.5 font-label text-label-sm';
+        statusDesc.textContent = 'Gerai sedang tutup sementara';
+      }
+    });
+
+    document.getElementById('add-menu-form').addEventListener('submit', (e) => {
+      e.preventDefault();
+      const titleInput = document.getElementById('menu-title');
+      const label = document.getElementById('submit-menu-label');
+      label.textContent = 'Tersimpan: ' + (titleInput.value || 'Menu Baru');
+      e.target.reset();
+    });
+  </script>
+
+
+</body></html>

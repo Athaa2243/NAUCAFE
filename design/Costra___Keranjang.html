@@ -1,0 +1,316 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Costra Bakery &amp; Cafe — Keranjang</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8d3253a976dbead6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-indigo': '#2E2A5E',
+        'brand-coffee': '#815439',
+        'brand-cream': '#FFF8F4',
+        'light-primary': '#2E2A5E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E3DFFF',
+        'light-on-primary-container': '#181348',
+        'light-secondary': '#815439',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBC9',
+        'light-on-secondary-container': '#4B2710',
+        'light-tertiary': '#7A5828',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDD',
+        'light-on-tertiary-container': '#462B00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F4',
+        'light-on-background': '#221A12',
+        'light-surface': '#FFF8F4',
+        'light-surface-dim': '#E7D7C9',
+        'light-surface-bright': '#FFF8F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1E5',
+        'light-surface-container': '#FBEBDD',
+        'light-surface-container-high': '#F5E6D7',
+        'light-surface-container-highest': '#EFE0D2',
+        'light-on-surface': '#221A12',
+        'light-surface-variant': '#E5E1EC',
+        'light-on-surface-variant': '#5F5D67',
+        'light-outline': '#8A7E72',
+        'light-outline-variant': '#D2C4B6',
+        'light-inverse-surface': '#382F25',
+        'light-inverse-on-surface': '#FEEEE0',
+        'light-inverse-primary': '#C5C0FE',
+        'dark-primary': '#C5C0FE',
+        'dark-on-primary': '#2E2A5D',
+        'dark-primary-container': '#444076',
+        'dark-on-primary-container': '#E3DFFF',
+        'dark-secondary': '#F5BA99',
+        'dark-on-secondary': '#4B2710',
+        'dark-secondary-container': '#663D24',
+        'dark-on-secondary-container': '#FFDBC9',
+        'dark-tertiary': '#ECBF86',
+        'dark-on-tertiary': '#462B00',
+        'dark-tertiary-container': '#5F4113',
+        'dark-on-tertiary-container': '#FFEEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#19120A',
+        'dark-on-background': '#EFE0D2',
+        'dark-surface': '#19120A',
+        'dark-surface-dim': '#19120A',
+        'dark-surface-bright': '#41382E',
+        'dark-surface-container-lowest': '#130D06',
+        'dark-surface-container-low': '#221A12',
+        'dark-surface-container': '#261E15',
+        'dark-surface-container-high': '#31291F',
+        'dark-surface-container-highest': '#3C332A',
+        'dark-on-surface': '#EFE0D2',
+        'dark-surface-variant': '#47464F',
+        'dark-on-surface-variant': '#C8C5D0',
+        'dark-outline': '#928F9A',
+        'dark-outline-variant': '#47464F',
+        'dark-inverse-surface': '#EFE0D2',
+        'dark-inverse-on-surface': '#382F25',
+        'dark-inverse-primary': '#5C588F',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Nunito"', 'sans-serif'],
+        'body': ['"Nunito"', 'sans-serif'],
+        'label': ['"Nunito"', 'sans-serif'],
+        'tagline': ['"Dancing Script"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'tagline-script': ['28px', { lineHeight: '34px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen w-full mx-auto bg-light-surface flex flex-col justify-between" style="max-width: 430px;">
+
+    <!-- Contextual Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm">
+      <a href="../home-menu/HomeMenu.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Kembali ke beranda" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-sm transition-transform duration-state-change ease-state-change active:scale-95">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">arrow_back</span>
+      </a>
+
+      <h1 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Keranjang</h1>
+
+      <span id="item-count-pill" class="rounded-full bg-light-surface-container-low px-gutter-md py-1.5 font-label text-label-md text-light-secondary tabular-nums" data-design-text-token="label-md">3 Item</span>
+    </header>
+
+    <!-- Cart Item List -->
+    <main class="flex-1 px-page-margin pb-gutter-lg flex flex-col gap-gutter-md">
+      <section aria-label="Daftar item keranjang" class="flex flex-col gap-gutter-sm">
+        <!-- Item 1 -->
+        <article class="cart-item rounded-xl bg-light-surface-container-lowest p-gutter-sm shadow-md flex items-center justify-between gap-gutter-sm" data-price="42000" data-qty="1">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAU0voUzeoeW6yQ0g4rv8CZLsNdTMdHIxzFHh6lnz4M7Qp1tWjMucy6LQH2Z5rcVEqB7a9epwXSp0fsA0nD_x3vLCgwauKh7j2CdwNvzXwTGSDIySYLjrUObDNKtGb8cQmxbUgyFU_G68PmZ58TKp-tRixgImauvrV9HQt8ch6mcEIOky9bj07g3aD5TceIgW8A771yYZgwmnTijd_xcBI5dPIgPlyxRW36IxcFsxXwvI7Kex-m9Txr" alt="Caramel Oat Latte" class="w-16 h-16 rounded-md object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="4fdfb3e0e1ae9a31===../../images/latte_caramel.jpg">
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Caramel Oat Latte</h2>
+              <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Rp 42.000</span>
+            </div>
+          </div>
+
+          <div class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low p-1 shrink-0">
+            <button type="button" aria-label="Kurangi jumlah Caramel Oat Latte" class="btn-minus w-8 h-8 rounded-full bg-light-surface-container-lowest text-light-on-surface inline-flex items-center justify-center shadow-sm transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+            </button>
+            <span class="qty-num font-title text-title-md text-light-on-surface px-1.5 tabular-nums" data-design-text-token="title-md">1</span>
+            <button type="button" aria-label="Tambah jumlah Caramel Oat Latte" class="btn-plus w-8 h-8 rounded-full bg-light-surface-container-lowest text-light-on-surface inline-flex items-center justify-center shadow-sm transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 2 -->
+        <article class="cart-item rounded-xl bg-light-surface-container-lowest p-gutter-sm shadow-md flex items-center justify-between gap-gutter-sm" data-price="32000" data-qty="1">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcrEppYw1FEZUs2hEUuzDFp1hG8gR-_WElExAq3jBzhbhzSglTlRurkITzrZtrxmuyhGltnOf48xBenO5HxLR1p7LY1zXa1zdaALYiuWDlb9yLPuaAqjyWqBjMoUmTzgAe_gb2dHdqLqezufPRE__W6S9di-UUIroiphr_Vla_dqu4ZA5_md7N-aSflHtn6dmjNLmPeJWTPCYBFT1XIyG7vEK1Ow2eUaBzSi7M7j6cX20CEZkijnJvAERF" alt="Butter Croissant" class="w-16 h-16 rounded-md object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="04cc568920d656bc===../../images/butter_croissant.jpg">
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Butter Croissant</h2>
+              <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Rp 32.000</span>
+            </div>
+          </div>
+
+          <div class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low p-1 shrink-0">
+            <button type="button" aria-label="Kurangi jumlah Butter Croissant" class="btn-minus w-8 h-8 rounded-full bg-light-surface-container-lowest text-light-on-surface inline-flex items-center justify-center shadow-sm transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+            </button>
+            <span class="qty-num font-title text-title-md text-light-on-surface px-1.5 tabular-nums" data-design-text-token="title-md">1</span>
+            <button type="button" aria-label="Tambah jumlah Butter Croissant" class="btn-plus w-8 h-8 rounded-full bg-light-surface-container-lowest text-light-on-surface inline-flex items-center justify-center shadow-sm transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </article>
+
+        <!-- Item 3 -->
+        <article class="cart-item rounded-xl bg-light-surface-container-lowest p-gutter-sm shadow-md flex items-center justify-between gap-gutter-sm" data-price="38000" data-qty="1">
+          <div class="flex items-center gap-gutter-sm min-w-0">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDiz3pjTuu354LD_hUT4fp9Fa9nBXGeQS-eiZ31PbxjNFea5u7nOEhqd7Hbb5hxHZnBsuTk-V2DwtAmw1Fr8DiKtzSVvZAy6ugYK68Jd1DOyYw-IRnjnooSu3P3V_RU83z991RcdwWZBmIsc4Lz7T5mYJr51w-NabMuGp7AeJLZEXmvFLUly-xV2UsV5HS_A5YgyXETAht4G1sTp_UIr_O679dckfmv6CqBMPGk6s6wE74TENp1pID63g" alt="Artisan Cappuccino" class="w-16 h-16 rounded-md object-cover shrink-0 bg-light-surface-container-low" data-stitch-original-src="4040ff3c8ecb12af===../../images/cappuccino_art.jpg">
+            <div class="flex flex-col gap-0.5 min-w-0">
+              <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Artisan Cappuccino</h2>
+              <span class="font-body text-body-md text-light-on-surface-variant tabular-nums" data-design-text-token="body-md">Rp 38.000</span>
+            </div>
+          </div>
+
+          <div class="inline-flex items-center gap-gutter-xs rounded-full bg-light-surface-container-low p-1 shrink-0">
+            <button type="button" aria-label="Kurangi jumlah Artisan Cappuccino" class="btn-minus w-8 h-8 rounded-full bg-light-surface-container-lowest text-light-on-surface inline-flex items-center justify-center shadow-sm transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">remove</span>
+            </button>
+            <span class="qty-num font-title text-title-md text-light-on-surface px-1.5 tabular-nums" data-design-text-token="title-md">1</span>
+            <button type="button" aria-label="Tambah jumlah Artisan Cappuccino" class="btn-plus w-8 h-8 rounded-full bg-light-surface-container-lowest text-light-on-surface inline-flex items-center justify-center shadow-sm transition-transform duration-state-change active:scale-95">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+            </button>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <!-- Bottom Summary & Buy Now CTA -->
+    <footer class="bg-light-surface-container-lowest px-page-margin pt-gutter-lg pb-gutter-xl rounded-t-xl shadow-lg flex flex-col gap-gutter-md">
+      <div class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Subtotal</span>
+          <span id="summary-subtotal" class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 112.000</span>
+        </div>
+        <div class="flex items-center justify-between">
+          <span class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Pajak (10%)</span>
+          <span id="summary-tax" class="font-title text-title-md text-light-on-surface tabular-nums" data-design-text-token="title-md">Rp 11.200</span>
+        </div>
+        <div class="border-t border-light-outline-variant pt-gutter-sm flex items-center justify-between">
+          <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Total</span>
+          <span id="summary-total" class="font-headline text-headline-md text-light-secondary tabular-nums" data-design-text-token="headline-md">Rp 123.200</span>
+        </div>
+      </div>
+
+      <button id="buy-now-btn" type="button" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-secondary text-light-on-secondary px-gutter-lg py-4 font-label text-label-lg shadow-md transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+        <span class="material-symbols-outlined text-title-md" aria-hidden="true">shopping_bag</span>
+        <span id="buy-now-label" data-design-text-token="label-lg">Buy Now</span>
+      </button>
+    </footer>
+
+  </div>
+
+  <script>
+    function formatIDR(num) {
+      return 'Rp ' + num.toLocaleString('id-ID');
+    }
+
+    function recalculate() {
+      let subtotal = 0;
+      let totalItems = 0;
+      document.querySelectorAll('.cart-item').forEach((item) => {
+        const price = Number(item.getAttribute('data-price') || 0);
+        const qty = Number(item.getAttribute('data-qty') || 0);
+        subtotal += price * qty;
+        totalItems += qty;
+      });
+      const tax = Math.round(subtotal * 0.1);
+      const total = subtotal + tax;
+
+      document.getElementById('item-count-pill').textContent = totalItems + ' Item';
+      document.getElementById('summary-subtotal').textContent = formatIDR(subtotal);
+      document.getElementById('summary-tax').textContent = formatIDR(tax);
+      document.getElementById('summary-total').textContent = formatIDR(total);
+    }
+
+    document.querySelectorAll('.cart-item').forEach((item) => {
+      const minusBtn = item.querySelector('.btn-minus');
+      const plusBtn = item.querySelector('.btn-plus');
+      const qtyLabel = item.querySelector('.qty-num');
+
+      minusBtn.addEventListener('click', () => {
+        let qty = Number(item.getAttribute('data-qty') || 1);
+        if (qty > 1) {
+          qty -= 1;
+          item.setAttribute('data-qty', String(qty));
+          qtyLabel.textContent = String(qty);
+          recalculate();
+        }
+      });
+
+      plusBtn.addEventListener('click', () => {
+        let qty = Number(item.getAttribute('data-qty') || 1);
+        qty += 1;
+        item.setAttribute('data-qty', String(qty));
+        qtyLabel.textContent = String(qty);
+        recalculate();
+      });
+    });
+
+    document.getElementById('buy-now-btn').addEventListener('click', () => {
+      document.getElementById('buy-now-label').textContent = 'Pesanan Berhasil Dibuat';
+    });
+  </script>
+
+
+</body></html>

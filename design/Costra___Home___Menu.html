@@ -1,0 +1,519 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Costra Bakery &amp; Cafe — Home &amp; Menu</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="8d3253a976dbead6===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'brand-indigo': '#2E2A5E',
+        'brand-coffee': '#815439',
+        'brand-cream': '#FFF8F4',
+        'light-primary': '#2E2A5E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#E3DFFF',
+        'light-on-primary-container': '#181348',
+        'light-secondary': '#815439',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#FFDBC9',
+        'light-on-secondary-container': '#4B2710',
+        'light-tertiary': '#7A5828',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFEEDD',
+        'light-on-tertiary-container': '#462B00',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FFF8F4',
+        'light-on-background': '#221A12',
+        'light-surface': '#FFF8F4',
+        'light-surface-dim': '#E7D7C9',
+        'light-surface-bright': '#FFF8F4',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#FFF1E5',
+        'light-surface-container': '#FBEBDD',
+        'light-surface-container-high': '#F5E6D7',
+        'light-surface-container-highest': '#EFE0D2',
+        'light-on-surface': '#221A12',
+        'light-surface-variant': '#E5E1EC',
+        'light-on-surface-variant': '#5F5D67',
+        'light-outline': '#8A7E72',
+        'light-outline-variant': '#D2C4B6',
+        'light-inverse-surface': '#382F25',
+        'light-inverse-on-surface': '#FEEEE0',
+        'light-inverse-primary': '#C5C0FE',
+        'dark-primary': '#C5C0FE',
+        'dark-on-primary': '#2E2A5D',
+        'dark-primary-container': '#444076',
+        'dark-on-primary-container': '#E3DFFF',
+        'dark-secondary': '#F5BA99',
+        'dark-on-secondary': '#4B2710',
+        'dark-secondary-container': '#663D24',
+        'dark-on-secondary-container': '#FFDBC9',
+        'dark-tertiary': '#ECBF86',
+        'dark-on-tertiary': '#462B00',
+        'dark-tertiary-container': '#5F4113',
+        'dark-on-tertiary-container': '#FFEEDD',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#19120A',
+        'dark-on-background': '#EFE0D2',
+        'dark-surface': '#19120A',
+        'dark-surface-dim': '#19120A',
+        'dark-surface-bright': '#41382E',
+        'dark-surface-container-lowest': '#130D06',
+        'dark-surface-container-low': '#221A12',
+        'dark-surface-container': '#261E15',
+        'dark-surface-container-high': '#31291F',
+        'dark-surface-container-highest': '#3C332A',
+        'dark-on-surface': '#EFE0D2',
+        'dark-surface-variant': '#47464F',
+        'dark-on-surface-variant': '#C8C5D0',
+        'dark-outline': '#928F9A',
+        'dark-outline-variant': '#47464F',
+        'dark-inverse-surface': '#EFE0D2',
+        'dark-inverse-on-surface': '#382F25',
+        'dark-inverse-primary': '#5C588F',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '20px',
+      },
+      fontFamily: {
+        'display': ['"Nunito"', 'sans-serif'],
+        'headline': ['"Nunito"', 'sans-serif'],
+        'title': ['"Nunito"', 'sans-serif'],
+        'body': ['"Nunito"', 'sans-serif'],
+        'label': ['"Nunito"', 'sans-serif'],
+        'tagline': ['"Dancing Script"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['40px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '800' }],
+        'display-lg-mobile': ['30px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '800' }],
+        'headline-lg': ['34px', { lineHeight: '42px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['24px', { lineHeight: '30px', letterSpacing: '-0.15px', fontWeight: '700' }],
+        'headline-md': ['20px', { lineHeight: '26px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '700' }],
+        'body-lg': ['15px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '500' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '500' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '700' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '14px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'tagline-script': ['28px', { lineHeight: '34px', letterSpacing: '0.2px', fontWeight: '600' }],
+      },
+      transitionDuration: {
+        'state-change': '150ms',
+        'surface-enter': '280ms',
+        'surface-exit': '180ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-enter': 'cubic-bezier(0.16, 1, 0.3, 1)',
+        'surface-exit': 'cubic-bezier(0.4, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@500;600;700;800&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Dancing+Script:wght@600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons {
+      display: inline-block; width: 1em; height: 1em; line-height: 1 !important;
+      box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle;
+    }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface antialiased">
+  <div class="min-h-screen w-full mx-auto bg-light-surface flex flex-col pb-24" style="max-width: 430px;">
+
+    <!-- Top App Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-sm">
+        <div class="w-10 h-10 rounded-full bg-light-surface-container-low text-light-secondary flex items-center justify-center shrink-0" aria-hidden="true">
+          <svg class="w-5 h-5" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M4.6 13.11 5.79 9.5a2 2 0 0 1 2.75-1.15l1.46.73a2 2 0 0 0 1.79 0l1.46-.73a2 2 0 0 1 2.75 1.15l1.19 3.61a2 2 0 0 1-.87 2.34l-1.57.94a5.5 5.5 0 0 1-5.5 0l-1.57-.94a2 2 0 0 1-.87-2.34Z"></path>
+            <path d="M8.5 9.2 10 15.5"></path>
+            <path d="M15.5 9.2 14 15.5"></path>
+            <path d="M4.5 14.5c-1.1.3-2 1.2-2 2.2 0 1.1.9 1.8 2 1.8.8 0 1.5-.4 1.9-1"></path>
+            <path d="M19.5 14.5c1.1.3 2 1.2 2 2.2 0 1.1-.9 1.8-2 1.8-.8 0-1.5-.4-1.9-1"></path>
+          </svg>
+        </div>
+        <div class="flex flex-col">
+          <span class="font-display text-title-lg text-light-on-surface leading-none" data-design-text-token="title-lg">costra</span>
+          <span class="font-label text-label-sm text-light-secondary tracking-wider" data-design-text-token="label-sm">BAKERY &amp; CAFE</span>
+        </div>
+      </div>
+
+      <div class="flex items-center gap-gutter-sm">
+        <button id="header-search-btn" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Cari menu" class="inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-sm transition-transform duration-state-change ease-state-change active:scale-95">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">search</span>
+        </button>
+
+        <a href="../cart-checkout/CartCheckout.html" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Buka keranjang belanja" class="relative inline-flex items-center justify-center w-11 h-11 rounded-full bg-light-surface-container-lowest text-light-on-surface shadow-sm transition-transform duration-state-change ease-state-change active:scale-95">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span class="absolute -top-1 -right-1 w-5 h-5 rounded-full bg-light-primary text-light-on-primary flex items-center justify-center font-label text-label-sm tabular-nums" data-design-text-token="label-sm">2</span>
+        </a>
+      </div>
+    </header>
+
+    <main class="px-page-margin flex flex-col gap-gutter-lg">
+
+      <!-- Hero Section with Soft Decorative Circle -->
+      <section class="relative overflow-hidden rounded-xl bg-light-surface-container-lowest p-gutter-lg shadow-md">
+        <div aria-hidden="true" class="absolute -right-10 -top-10 w-56 h-56 rounded-full bg-light-secondary-container opacity-50"></div>
+        <div aria-hidden="true" class="absolute -left-8 -bottom-12 w-36 h-36 rounded-full bg-light-surface-container-low opacity-90"></div>
+
+        <div class="relative z-10 flex flex-col items-start gap-gutter-sm">
+          <p data-component-id="typography-tagline" data-component-type="typography" data-component-variant="display" data-design-text-token="tagline-script" class="font-tagline text-tagline-script text-light-secondary">awake your senses</p>
+
+          <h1 data-component-id="typography-display" data-component-type="typography" data-component-variant="display" data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-light-on-surface text-balance">Freshly Baked,<br>Brewed Daily</h1>
+
+          <p data-component-id="typography-body" data-component-type="typography" data-component-variant="body" data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-prose">Roti panggang hangat dan kopi pilihan setiap pagi untuk menemani harimu.</p>
+
+          <div class="pt-gutter-xs">
+            <a href="#menu-catalog" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-light-primary text-light-on-primary px-gutter-lg py-3 font-label text-label-lg shadow-md transition-transform duration-state-change ease-state-change hover:opacity-95 active:scale-95">
+              <span data-design-text-token="label-lg">Order Now</span>
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">arrow_forward</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- Coffee Category 2-Column Grid -->
+      <section aria-label="Kategori Coffee" class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Coffee</h2>
+          <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Single Origin &amp; Blend</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Coffee Card 1 -->
+          <a href="../product-detail/ProductDetail.html" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-lowest p-gutter-sm shadow-md flex flex-col gap-gutter-sm transition-transform duration-state-change ease-state-change active:scale-95">
+            <div class="w-full aspect-square rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAU0voUzeoeW6yQ0g4rv8CZLsNdTMdHIxzFHh6lnz4M7Qp1tWjMucy6LQH2Z5rcVEqB7a9epwXSp0fsA0nD_x3vLCgwauKh7j2CdwNvzXwTGSDIySYLjrUObDNKtGb8cQmxbUgyFU_G68PmZ58TKp-tRixgImauvrV9HQt8ch6mcEIOky9bj07g3aD5TceIgW8A771yYZgwmnTijd_xcBI5dPIgPlyxRW36IxcFsxXwvI7Kex-m9Txr" alt="Caramel Oat Latte" class="w-full h-full object-cover" data-stitch-original-src="4fdfb3e0e1ae9a31===../../images/latte_caramel.jpg">
+            </div>
+            <div class="flex flex-col gap-gutter-xs px-1 pb-1">
+              <div class="flex items-center gap-1.5">
+                <span class="w-5 h-5 rounded-full bg-light-surface-container-low text-light-secondary inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4.6 13.11 5.79 9.5a2 2 0 0 1 2.75-1.15l1.46.73a2 2 0 0 0 1.79 0l1.46-.73a2 2 0 0 1 2.75 1.15l1.19 3.61a2 2 0 0 1-.87 2.34l-1.57.94a5.5 5.5 0 0 1-5.5 0l-1.57-.94a2 2 0 0 1-.87-2.34Z"></path>
+                  </svg>
+                </span>
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">costra</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Caramel Oat Latte</h3>
+              <ul class="flex flex-col gap-0.5 font-label text-label-md text-light-on-surface-variant">
+                <li data-design-text-token="label-md">Asal: Aceh Gayo</li>
+                <li data-design-text-token="label-md">Roast: Medium</li>
+              </ul>
+            </div>
+          </a>
+
+          <!-- Coffee Card 2 -->
+          <a href="../product-detail/ProductDetail.html" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-lowest p-gutter-sm shadow-md flex flex-col gap-gutter-sm transition-transform duration-state-change ease-state-change active:scale-95">
+            <div class="w-full aspect-square rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDiz3pjTuu354LD_hUT4fp9Fa9nBXGeQS-eiZ31PbxjNFea5u7nOEhqd7Hbb5hxHZnBsuTk-V2DwtAmw1Fr8DiKtzSVvZAy6ugYK68Jd1DOyYw-IRnjnooSu3P3V_RU83z991RcdwWZBmIsc4Lz7T5mYJr51w-NabMuGp7AeJLZEXmvFLUly-xV2UsV5HS_A5YgyXETAht4G1sTp_UIr_O679dckfmv6CqBMPGk6s6wE74TENp1pID63g" alt="Artisan Cappuccino" class="w-full h-full object-cover" data-stitch-original-src="4040ff3c8ecb12af===../../images/cappuccino_art.jpg">
+            </div>
+            <div class="flex flex-col gap-gutter-xs px-1 pb-1">
+              <div class="flex items-center gap-1.5">
+                <span class="w-5 h-5 rounded-full bg-light-surface-container-low text-light-secondary inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4.6 13.11 5.79 9.5a2 2 0 0 1 2.75-1.15l1.46.73a2 2 0 0 0 1.79 0l1.46-.73a2 2 0 0 1 2.75 1.15l1.19 3.61a2 2 0 0 1-.87 2.34l-1.57.94a5.5 5.5 0 0 1-5.5 0l-1.57-.94a2 2 0 0 1-.87-2.34Z"></path>
+                  </svg>
+                </span>
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">costra</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Artisan Cappuccino</h3>
+              <ul class="flex flex-col gap-0.5 font-label text-label-md text-light-on-surface-variant">
+                <li data-design-text-token="label-md">Asal: Toraja Sapan</li>
+                <li data-design-text-token="label-md">Roast: Medium-Dark</li>
+              </ul>
+            </div>
+          </a>
+
+          <!-- Coffee Card 3 -->
+          <a href="../product-detail/ProductDetail.html" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-lowest p-gutter-sm shadow-md flex flex-col gap-gutter-sm transition-transform duration-state-change ease-state-change active:scale-95">
+            <div class="w-full aspect-square rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDwAJcIls7CHNMz98r122EGtJMX0_7C7a5kPEIbnFIVw_7J1jjebyIUTRKDPpBfO--GLQTAPmc7DJ8tb-r8gIQYR5S97tEhuNDDmoC1gWSqWyunmtac3pL_BdWYK0OE_Yzmr5gMShcbOwGiScpRxZo12AJfnoNi00j3Ktg-q2o2Ef_C0SMUjKmEq13NeYzFj4kE6F19xmISeo0-oDRWQQoGVM81s7eCNDEPK09NiUj2FiE73g" alt="Slow Cold Brew" class="w-full h-full object-cover" data-stitch-original-src="7fc4be3c8dbf9bb8===../../images/cold_brew.jpg">
+            </div>
+            <div class="flex flex-col gap-gutter-xs px-1 pb-1">
+              <div class="flex items-center gap-1.5">
+                <span class="w-5 h-5 rounded-full bg-light-surface-container-low text-light-secondary inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4.6 13.11 5.79 9.5a2 2 0 0 1 2.75-1.15l1.46.73a2 2 0 0 0 1.79 0l1.46-.73a2 2 0 0 1 2.75 1.15l1.19 3.61a2 2 0 0 1-.87 2.34l-1.57.94a5.5 5.5 0 0 1-5.5 0l-1.57-.94a2 2 0 0 1-.87-2.34Z"></path>
+                  </svg>
+                </span>
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">costra</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Slow Cold Brew</h3>
+              <ul class="flex flex-col gap-0.5 font-label text-label-md text-light-on-surface-variant">
+                <li data-design-text-token="label-md">Asal: Kintamani</li>
+                <li data-design-text-token="label-md">Roast: Light-Medium</li>
+              </ul>
+            </div>
+          </a>
+
+          <!-- Coffee Card 4 -->
+          <a href="../product-detail/ProductDetail.html" data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="h-full rounded-xl bg-light-surface-container-lowest p-gutter-sm shadow-md flex flex-col gap-gutter-sm transition-transform duration-state-change ease-state-change active:scale-95">
+            <div class="w-full aspect-square rounded-md overflow-hidden bg-light-surface-container-low">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCu5H2oGu4t6kHHzH4MOV6A3vmlVUJqrlubqFAhPeHnpt0BZ1lJN0dYJU-KtkHkAqAQqdJa9FdJXKVd5TZD_5vDo1tBTk1HDS9g4kxZSoaC67eSGoebwizPFRk5E7Xgflr1t8RliJBVZATJIoXV1cmgdAY1GOmil3_PUd827C58HItIEafOP-jyIVG0H3bv2XB2_qrv8aXWpkHRVBF8cXRH-kfLtrI4tSARTZii-k7Scm4uA_SGEleQtA" alt="Citrus Espresso" class="w-full h-full object-cover" data-stitch-original-src="dd313e15760aaecc===../../images/espresso_tonic.jpg">
+            </div>
+            <div class="flex flex-col gap-gutter-xs px-1 pb-1">
+              <div class="flex items-center gap-1.5">
+                <span class="w-5 h-5 rounded-full bg-light-surface-container-low text-light-secondary inline-flex items-center justify-center shrink-0" aria-hidden="true">
+                  <svg class="w-3 h-3" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M4.6 13.11 5.79 9.5a2 2 0 0 1 2.75-1.15l1.46.73a2 2 0 0 0 1.79 0l1.46-.73a2 2 0 0 1 2.75 1.15l1.19 3.61a2 2 0 0 1-.87 2.34l-1.57.94a5.5 5.5 0 0 1-5.5 0l-1.57-.94a2 2 0 0 1-.87-2.34Z"></path>
+                  </svg>
+                </span>
+                <span class="font-label text-label-sm text-light-secondary" data-design-text-token="label-sm">costra</span>
+              </div>
+              <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Citrus Espresso</h3>
+              <ul class="flex flex-col gap-0.5 font-label text-label-md text-light-on-surface-variant">
+                <li data-design-text-token="label-md">Asal: Flores Bajawa</li>
+                <li data-design-text-token="label-md">Roast: Medium</li>
+              </ul>
+            </div>
+          </a>
+        </div>
+      </section>
+
+      <!-- Fulfillment Mode Selector -->
+      <section aria-label="Metode pemesanan" class="grid grid-cols-3 gap-gutter-sm rounded-full bg-light-surface-container-low p-1.5">
+        <button type="button" data-mode="pickup" aria-pressed="true" class="mode-btn rounded-full bg-light-primary text-light-on-primary py-2 px-gutter-sm font-label text-label-md shadow-sm transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Pickup</span>
+        </button>
+        <button type="button" data-mode="delivery" aria-pressed="false" class="mode-btn rounded-full text-light-on-surface-variant py-2 px-gutter-sm font-label text-label-md transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Delivery</span>
+        </button>
+        <button type="button" data-mode="dine-in" aria-pressed="false" class="mode-btn rounded-full text-light-on-surface-variant py-2 px-gutter-sm font-label text-label-md transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Dari Meja</span>
+        </button>
+      </section>
+
+      <!-- Costra Member Club Card -->
+      <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="rounded-xl bg-light-surface-container-lowest p-gutter-md shadow-md flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <div class="flex items-center gap-gutter-xs">
+            <span class="material-symbols-outlined text-title-md text-light-secondary" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">workspace_premium</span>
+            <h2 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Costra Member Club</h2>
+          </div>
+          <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">2 cap lagi untuk kopi gratis</p>
+          <div class="flex items-center gap-1 pt-gutter-xs" aria-label="6 dari 8 cap terkumpul">
+            <span class="w-5 h-2 rounded-full bg-light-secondary"></span>
+            <span class="w-5 h-2 rounded-full bg-light-secondary"></span>
+            <span class="w-5 h-2 rounded-full bg-light-secondary"></span>
+            <span class="w-5 h-2 rounded-full bg-light-secondary"></span>
+            <span class="w-5 h-2 rounded-full bg-light-secondary"></span>
+            <span class="w-5 h-2 rounded-full bg-light-secondary"></span>
+            <span class="w-5 h-2 rounded-full bg-light-surface-container-high"></span>
+            <span class="w-5 h-2 rounded-full bg-light-surface-container-high"></span>
+          </div>
+        </div>
+        <div class="rounded-lg bg-light-secondary-container text-light-on-secondary-container px-gutter-md py-gutter-sm flex flex-col items-center shrink-0">
+          <span class="font-headline text-headline-md tabular-nums" data-design-text-token="headline-md">6/8</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Cap</span>
+        </div>
+      </article>
+
+      <!-- Searchbar -->
+      <form data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="w-full flex items-center gap-gutter-sm rounded-full bg-light-surface-container-lowest px-gutter-md py-2 shadow-sm">
+        <span class="material-symbols-outlined text-title-lg text-light-on-surface-variant" aria-hidden="true">search</span>
+        <input id="search-input-01" type="search" aria-label="Cari kopi atau roti" placeholder="Cari croissant, latte, atau matcha..." class="w-full border-0 bg-transparent p-0 font-body text-body-md text-light-on-surface placeholder:text-light-on-surface-variant focus:ring-0">
+        <button type="button" aria-label="Filter menu" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container-low text-light-secondary transition-transform duration-state-change ease-state-change active:scale-95">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">tune</span>
+        </button>
+      </form>
+
+      <!-- Category Filter Chips -->
+      <section aria-label="Kategori menu" class="flex items-center gap-gutter-sm overflow-x-auto pb-1">
+        <button type="button" data-cat="all" data-component-id="chip-filter-active" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="cat-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-2 font-label text-label-md shadow-sm transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Semua</span>
+        </button>
+        <button type="button" data-cat="coffee" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="cat-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant px-gutter-md py-2 font-label text-label-md shadow-sm transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Kopi Susu</span>
+        </button>
+        <button type="button" data-cat="pastry" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="cat-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant px-gutter-md py-2 font-label text-label-md shadow-sm transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Pastry</span>
+        </button>
+        <button type="button" data-cat="non-coffee" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="cat-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant px-gutter-md py-2 font-label text-label-md shadow-sm transition-colors duration-state-change ease-state-change">
+          <span data-design-text-token="label-md">Matcha</span>
+        </button>
+      </section>
+
+      <!-- Menu Grid -->
+      <section id="menu-catalog" class="flex flex-col gap-gutter-md">
+        <div class="flex items-baseline justify-between">
+          <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Favorit Hari Ini</h2>
+          <span class="font-label text-label-md text-light-secondary" data-design-text-token="label-md">Costra Kemang</span>
+        </div>
+
+        <div class="grid grid-cols-2 gap-gutter-md items-stretch">
+          <!-- Item 1 -->
+          <a href="../product-detail/ProductDetail.html" data-category="coffee" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="menu-card h-full rounded-xl bg-light-surface-container-lowest p-gutter-sm shadow-md flex flex-col justify-between gap-gutter-sm transition-transform duration-state-change ease-state-change active:scale-95">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-full aspect-square rounded-md overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAU0voUzeoeW6yQ0g4rv8CZLsNdTMdHIxzFHh6lnz4M7Qp1tWjMucy6LQH2Z5rcVEqB7a9epwXSp0fsA0nD_x3vLCgwauKh7j2CdwNvzXwTGSDIySYLjrUObDNKtGb8cQmxbUgyFU_G68PmZ58TKp-tRixgImauvrV9HQt8ch6mcEIOky9bj07g3aD5TceIgW8A771yYZgwmnTijd_xcBI5dPIgPlyxRW36IxcFsxXwvI7Kex-m9Txr" alt="Oat Milk Caramel Latte" class="w-full h-full object-cover" data-stitch-original-src="4fdfb3e0e1ae9a31===../../images/latte_caramel.jpg">
+              </div>
+              <div class="flex flex-col gap-gutter-xs px-1">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Caramel Latte</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Espresso &amp; karamel</p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between px-1 pt-1">
+              <span class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">Rp 42.000</span>
+              <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              </span>
+            </div>
+          </a>
+
+          <!-- Item 2 -->
+          <a href="../product-detail/ProductDetail.html" data-category="pastry" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="menu-card h-full rounded-xl bg-light-surface-container-lowest p-gutter-sm shadow-md flex flex-col justify-between gap-gutter-sm transition-transform duration-state-change ease-state-change active:scale-95">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-full aspect-square rounded-md overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBcrEppYw1FEZUs2hEUuzDFp1hG8gR-_WElExAq3jBzhbhzSglTlRurkITzrZtrxmuyhGltnOf48xBenO5HxLR1p7LY1zXa1zdaALYiuWDlb9yLPuaAqjyWqBjMoUmTzgAe_gb2dHdqLqezufPRE__W6S9di-UUIroiphr_Vla_dqu4ZA5_md7N-aSflHtn6dmjNLmPeJWTPCYBFT1XIyG7vEK1Ow2eUaBzSi7M7j6cX20CEZkijnJvAERF" alt="French Butter Croissant" class="w-full h-full object-cover" data-stitch-original-src="04cc568920d656bc===../../images/butter_croissant.jpg">
+              </div>
+              <div class="flex flex-col gap-gutter-xs px-1">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Butter Croissant</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Mentega Prancis hangat</p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between px-1 pt-1">
+              <span class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">Rp 32.000</span>
+              <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              </span>
+            </div>
+          </a>
+
+          <!-- Item 3 -->
+          <a href="../product-detail/ProductDetail.html" data-category="non-coffee" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="menu-card h-full rounded-xl bg-light-surface-container-lowest p-gutter-sm shadow-md flex flex-col justify-between gap-gutter-sm transition-transform duration-state-change ease-state-change active:scale-95">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-full aspect-square rounded-md overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD2dxLF_4AcKlMva7ClC-yCnbij4Soah0ebd4t4td3CknfDEnxyjCP90x-2AxWSUS3HyA4Mu6Ho2n5aF3366D6t4yExGDSpvGan0fr2MSQoiVX_TOvxFpMVUKUtLWSBlX4wIFAASaUKB_xxwDsXa2E8KlCvJXxxV2umldPAPFmnLT-uR42fPKFIN9wplhUbeJ8TFltv-pXMEUqTNPIPjtBJ-cJj6I3GaSLys8BOkf1z7XBkjohM1Q" alt="Velvet Matcha Cream" class="w-full h-full object-cover" data-stitch-original-src="df6a4ff8dbb73041===../../images/matcha_cream.jpg">
+              </div>
+              <div class="flex flex-col gap-gutter-xs px-1">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Velvet Matcha</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Matcha Uji &amp; krim</p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between px-1 pt-1">
+              <span class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">Rp 45.000</span>
+              <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              </span>
+            </div>
+          </a>
+
+          <!-- Item 4 -->
+          <a href="../product-detail/ProductDetail.html" data-category="pastry" data-component-id="card-interactive" data-component-type="card" data-component-variant="interactive" class="menu-card h-full rounded-xl bg-light-surface-container-lowest p-gutter-sm shadow-md flex flex-col justify-between gap-gutter-sm transition-transform duration-state-change ease-state-change active:scale-95">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="w-full aspect-square rounded-md overflow-hidden bg-light-surface-container-low">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrBpKXRb6O4ddnPVU2CQf_nrEElnN53lF5m6CRQpN4YEHOk6dMzrMe9kIeaf95Y6MZB5w280-WluQRYV7oyWELYeIZXH4Io-B-tUpPMSKByrF6q9Daz9aXA6B6xL4vtJEdJvQB1u-AdclTU4Q-EzIbwQbSMe0D-q7zJuS_4hkblu7C4nGLSwGd0m1mpunSzotVWBENIH38IeuD0JBku9gtBuGC7P3d1UIdOWtEbjjaeeyrEBsv0AhqE" alt="Cardamom Cinnamon Roll" class="w-full h-full object-cover" data-stitch-original-src="08a64b2f29822c3b===../../images/cinnamon_roll.jpg">
+              </div>
+              <div class="flex flex-col gap-gutter-xs px-1">
+                <h3 class="font-title text-title-md text-light-on-surface" data-design-text-token="title-md">Cinnamon Roll</h3>
+                <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Kayu manis &amp; glasir</p>
+              </div>
+            </div>
+            <div class="flex items-center justify-between px-1 pt-1">
+              <span class="font-title text-title-md text-light-primary tabular-nums" data-design-text-token="title-md">Rp 34.000</span>
+              <span class="w-8 h-8 rounded-full bg-light-primary text-light-on-primary inline-flex items-center justify-center">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">add</span>
+              </span>
+            </div>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- Bottom Navigation Bar -->
+    <nav aria-label="Navigasi utama" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-md z-30 px-page-margin pb-gutter-md">
+      <div class="rounded-full bg-light-surface-container-lowest shadow-lg px-gutter-lg py-2.5 flex items-center justify-around">
+        <a href="HomeMenu.html" class="flex flex-col items-center gap-0.5 text-light-primary" aria-current="page">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">home</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Beranda</span>
+        </a>
+        <a href="../product-detail/ProductDetail.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">local_cafe</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Menu</span>
+        </a>
+        <a href="../cart-checkout/CartCheckout.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">shopping_bag</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Keranjang</span>
+        </a>
+        <a href="../splash-onboarding/SplashOnboarding.html" class="flex flex-col items-center gap-0.5 text-light-on-surface-variant">
+          <span class="material-symbols-outlined text-title-lg" aria-hidden="true">workspace_premium</span>
+          <span class="font-label text-label-sm" data-design-text-token="label-sm">Member</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    document.querySelectorAll('.mode-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        document.querySelectorAll('.mode-btn').forEach((b) => {
+          b.setAttribute('aria-pressed', 'false');
+          b.className = 'mode-btn rounded-full text-light-on-surface-variant py-2 px-gutter-sm font-label text-label-md transition-colors duration-state-change ease-state-change';
+        });
+        btn.setAttribute('aria-pressed', 'true');
+        btn.className = 'mode-btn rounded-full bg-light-primary text-light-on-primary py-2 px-gutter-sm font-label text-label-md shadow-sm transition-colors duration-state-change ease-state-change';
+      });
+    });
+
+    document.querySelectorAll('.cat-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        const cat = chip.getAttribute('data-cat');
+        document.querySelectorAll('.cat-chip').forEach((c) => {
+          c.setAttribute('aria-pressed', 'false');
+          c.className = 'cat-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest text-light-on-surface-variant px-gutter-md py-2 font-label text-label-md shadow-sm transition-colors duration-state-change ease-state-change';
+        });
+        chip.setAttribute('aria-pressed', 'true');
+        chip.className = 'cat-chip shrink-0 inline-flex items-center justify-center rounded-full bg-light-primary text-light-on-primary px-gutter-md py-2 font-label text-label-md shadow-sm transition-colors duration-state-change ease-state-change';
+
+        document.querySelectorAll('.menu-card').forEach((card) => {
+          if (cat === 'all' || card.getAttribute('data-category') === cat) {
+            card.removeAttribute('hidden');
+          } else {
+            card.setAttribute('hidden', 'true');
+          }
+        });
+      });
+    });
+  </script>
+
+
+</body></html>

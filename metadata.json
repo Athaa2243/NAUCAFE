@@ -1,0 +1,6 @@
+{
+  "name": "Costra Bakery & Cafe",
+  "description": "Pesan kopi single origin dan roti panggang hangat Costra untuk ambil di gerai, antar ke lokasi, atau langsung dari meja sambil mengumpulkan cap member.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
